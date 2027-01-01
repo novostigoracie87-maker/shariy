@@ -17,7 +17,7 @@ jobs:
       - run: python check_once.py
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
-          CHANNEL_ID: ${{ secrets.CHANNEL_ID }}
+          CHANNEL_ID: ${{ secrets.SHARIY_POSTS }}
       - run: |
           git config user.name "bot"
           git config user.email "bot@github.com"
